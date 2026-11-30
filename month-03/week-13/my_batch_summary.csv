@@ -1,0 +1,4 @@
+file,status,records
+surulere_central.csv,done,2
+surulere_corrupt.csv,failed,
+surulere_east.csv,done,2

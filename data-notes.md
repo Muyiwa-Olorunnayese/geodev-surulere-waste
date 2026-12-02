@@ -61,3 +61,11 @@
 ## Quality Summary & Project Verdict
 - **Good Enough For:** Simulating municipal compactor truck accessibility and identifying peripheral residential communities falling outside primary transfer station coverage.
 - **Not Good Enough For:** Evaluating household-level pedestrian walkability, as neighborhood communal dustbins are unmapped in open repositories.
+
+---
+
+   ## Month 3 Pipeline Inputs
+   - `data/processed/surulere_boundary_utm31.gpkg`: Administrative boundary for Surulere LGA, Lagos, derived from GRID3 Nigeria boundaries and reprojected to EPSG:32631.
+   - `surulere_waste_points.csv`: Field-verified coordinates of formal waste transfer stations and collection depots in Surulere LGA.
+   - `data/raw/surulere_waste_ops.csv`: Operational summary table recording estimated daily waste tonnage (450 tons/day) and active collection fleet size for Surulere LGA.
+   - `data/raw/lagos_dem.tif`: 30m Digital Elevation Model (SRTM/Copernicus GLO-30) covering Lagos State, stored locally and excluded via `.gitignore`.

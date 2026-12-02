@@ -79,3 +79,7 @@ Breaking Python operations into modular, single-responsibility functions finally
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32631 and measured 1 km waste facility catchment reach and unserviced deficit area.
 - Week 12: Rasters. Computed NDVI for Surulere LGA and summarised it per LGA boundary polygon.
 - Week 13: Batch processing. my_batch.py processes Surulere waste facility audit CSVs for every file in a folder and logs each run.
+- Week 14: Pipeline. One command builds service gap, facility density, tonnage load, and elevation indicators for Surulere LGA.
+
+### Month 3 reflection
+Separating reusable functions into `lga_tools.py` while keeping file paths and thresholds in a single settings block at the top of `pipeline.py` finally made modular geospatial programming click for me. Automating raster window clipping across arbitrary polygon projections still feels slightly tricky when switching between geographic and UTM grids, so I rely on explicit `.to_crs(src.crs)` checks before masking. Running the full pipeline confirms that over four-fifths of Surulere LGA sits beyond a 1 km walk from formal waste infrastructure on low-lying terrain prone to drainage blockages.
